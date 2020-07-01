@@ -1,25 +1,27 @@
 # DESCRIPTION
-Le modèle est composé d'un objet. Cet objet est nommé "schéma" car il represente l'utilisateur (firstname, pseudo, mail...). Il sera utilisé lors des requêtes du CRUD du contrôleur.
+Les routes assurent le routing des requêtes. Sans elles, l'API ne pourrait pas fonctionner car elle ne saurait pas quel verbe du protocole http utilisé et quelle méthode du controller utiliser.
 
 ## ÉLÉMENTS REQUIS
-Pour construire ce schéma, il faut obligatoirement mongoose car nous travaillons avec la base de données MongoDB
+Pour construire les routes, il faut récupérer le controller qui contient toutes les requêtes ainsi que le framework Express.
 ```js
-const mongoose = require('mongoose');
+const userController = require('../contoller/user_controller');
+const express = require('express');
+const router = express.Router();
 ```
 
-## CONSTRUCTION DE L'OBJET
-Le schéma est un objet qui renferme plusieurs objets. Par exemple : 
+## CONSTRUCTION D'UNE ROUTE
+Toutes les routes sont construites de la même façon : 
 ```js
-firstname: {
-   type: String,
-   required: true
-},
+router.verbe('/nom_route', nom_controller.nom_methode);
 ```
-Chaque objet doit être typé et dire s'il est obligatoire ou non.
+Exemple : 
+```js
+router.post('/create', userController.createUser);
+```
 
 
 ## EXPORTS
-Il faut ensuite exporter le model afin que le reste de l'API puisse l'utiliser.
+Il faut ensuite exporter router.
 ```js
-module.exports = mongoose.model('RunningMap_model', runningSchema);
+module.exports = router;
 ```
