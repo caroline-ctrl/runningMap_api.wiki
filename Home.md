@@ -1,6 +1,6 @@
 # ACCUEIL - API nodeJS - Running Map
 ## API NodeJS
-Cette API travaille en symbiose avec l'application Angular et l'application Ionic. 
+Cette API travaille en symbiose avec l'application Angular (https://github.com/caroline-ctrl/runningMap_angular) et l'application Ionic. 
 Elle permet de lancer des requêtes sur la base de données mongoDB. Cette base comprend une collection user.
 
 ## Squelette
