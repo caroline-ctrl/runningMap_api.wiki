@@ -1,11 +1,9 @@
 # ACCUEIL - API nodeJS - Running Map
-## Description
-### Projet de stage : 
-### API NodeJS
+## API NodeJS
 Cette API travaille en symbiose avec l'application Angular et l'application Ionic. 
 Elle permet de lancer des requêtes sur la base de données mongoDB. Cette base comprend une collection user.
 
-### Squelette
+## Squelette
 L'api est composé 
 * **d'un modèle** : il renferme le schema d'un user qui est envoyé à la bdd lors de la requête create ou utilisé lors du update, delete ou get.
 * **d'un contrôleur** : il contient la totalité des requêtes du CRUD.
