@@ -19,3 +19,8 @@ useUnifiedTopology: true
 useUnifiedTopology permet d'utiliser le nouveau moteur de découverte et de surveillance du serveur en le definissant sur true
 
 * **server.js** : le code permet d'écouter le port 3000.
+
+
+## DOCUMENTATIONS OFFICIELLES
+https://nodejs.org/en/docs/guides/
+https://www.mongodb.com/fr
